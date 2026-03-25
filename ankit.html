@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>happy birthday ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 350px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      animation: pop 0.8s ease;
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: #666;
+      color: white;
+    }
+
+     </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1 id="question">Are you jiya </h1>
+
+  <div id="buttons">
+    <button class="yes" onclick="yesClick()">Yes</button>
+    <button class="no" onclick="noClick()">No</button>
+  </div>
+
+  <p id="message"></p>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const name = params.get("name");
+
+  if (name) {
+    document.getElementById("question").innerHTML =
+      "happy birthday to my presious girl of my life ,my love, my sweetheart";
+  }
+
+  function yesClick() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("buttons").style.display = "none";
+    document.getElementById("message").innerHTML =
+      " <h3><b>Happy Birthday to my precious girl of my life, my love, my sweetheart <br>HAPPY BIRTHDAY JIYA</h3></b><br>" +
+      "<h4><b>Mere pass apke liye ek shayri hai</b></h4><br>" +
+      "Phoolon ne amrit ka jaam bheja hai,<br>Taaron ne gagan se salaam bheja hai,<br>Khushiyon bhari ho zindagi aapki,<br>Yeh dil se humne paigham bheja hai.<br><br>Happy Birthday, My Love!<br><br><br>Plz give feedback to my inbox about these"
+     }
+
+  function noClick() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("buttons").style.display = "none";
+    document.getElementById("message").innerHTML =
+      "<h2>Sorry These message is not for you </h2><br><br>" +
+      " <h2>You may close this page. </h2>";
+  }
+
+  function playMusic() {
+    document.getElementById("bgm").play();
+  }
+</script>
+
+</body>
+</html>
